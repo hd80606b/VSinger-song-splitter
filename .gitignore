@@ -1,0 +1,47 @@
+# Local working files and generated results
+/tmp/
+/work/
+/output/
+/evidence/
+/models/
+/downloads/
+/result_*.csv
+/timeline.txt
+/verify*.json
+/probe.json
+/features.npz
+/db.npy
+/timeline.proposed.txt
+/win_*.txt
+/cover.*
+*.pid
+*.log
+*.log.*
+*.part
+*.ytdl
+
+# Credentials and local configuration
+*[Cc][Oo][Oo][Kk][Ii][Ee]*.json
+*[Cc][Oo][Oo][Kk][Ii][Ee]*.txt
+.env
+.env.*
+
+# Media and model weights
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.opus
+*.safetensors
+
+# Python and OS metadata
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
