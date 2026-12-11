@@ -397,7 +397,7 @@ ffmpeg -ss 3 -i "<回放>.mp4" -frames:v 1 -q:v 2 cover.jpg
 
 ## 12. 上传（biliup 多P）
 
-真正干活的是 **biliup**（Rust 版 CLI，B 站多P投稿工具）：登录态、分P上传、封面、简介、分区、投稿接口全由它完成。
+实际上传由第三方工具 **[biliup](https://github.com/biliup/biliup)**（Rust CLI）完成，包括登录态、分 P 上传、封面和投稿参数。本仓库不包含 biliup 本体；安装说明和许可证见上游仓库。
 本包里的 `scripts/upload_multipart.py` 是个包装脚本：检查文件、顺序、封面和所提供的报告，拼好投稿元数据，再后台调用 `biliup`。只在需要投稿时进入本节；请用绝对路径指定成品目录、封面、biliup 和凭据，否则后台进程可能因工作目录不同而找不到它们。
 
 ```bash

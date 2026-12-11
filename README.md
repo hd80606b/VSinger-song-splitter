@@ -81,8 +81,11 @@ CSV 字段、上传重试与断点续传、自检清单、移植到播客/讲座
 
 ## 注意
 
-- 上传引擎是 **biliup**（Rust CLI）；`scripts/upload_multipart.py` 只是包一层门禁、拼简介/标签、后台起进程，不包含上传逻辑。
 - **起点清单不需要放在任何特定目录**（没有 Downloads / 时间轴.txt 之类的约定）；真正被脚本读的是 `result_<ID>.csv`。
 - 音频统一转 **16 kHz 单声道**（`audio16k.wav`），`transcribe_tail.py` 会据此工作；改 `--sr` 只会让下游 ASR 报错，不建议动。
 - `cookies.json` / `cookies.txt` 等同账号凭据，**不要**随包分享。回放、成品、模型和运行日志也不要提交到仓库。
-- 仓库以 [MIT 许可证](LICENSE) 发布代码；许可证不授予对回放、歌曲或封面的使用权。
+- 仓库以 [MIT 许可证](LICENSE) 发布自身代码；许可证不授予对回放、歌曲或封面的使用权。
+
+## 致谢与第三方工具
+
+感谢 [biliup 项目及其贡献者](https://github.com/biliup/biliup)提供 B 站投稿工具。本仓库不包含 biliup 本体；`scripts/upload_multipart.py` 只负责准备投稿信息并调用你单独安装的 biliup CLI。只做本地切歌不需要安装它。biliup 的安装说明和许可证请以上游仓库为准。
