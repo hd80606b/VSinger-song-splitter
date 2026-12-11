@@ -27,12 +27,10 @@
 
 ```
 # A. 有时间轴
-用 live-song-split-and-upload 这个 skill，按 timeline.txt 把 video.mp4 切了，
-先定终点，再切分并校验，完成后把成品和校验结果给我。不要上传。
+用 live-song-split-and-upload 这个 skill，按 timeline.txt 对 video.mp4 进行歌切，不要上传。
 
 # B. 没时间轴
-用 live-song-split-and-upload 这个 skill 把 video.mp4 里的歌曲段找出来，
-先给我候选起点清单，我确认后再定终点、切分和校验。不要上传。
+用 live-song-split-and-upload 这个 skill 直接对 video.mp4 进行歌切，自行判断起点并切一版，标出拿不准的片段供我试听，不要上传。
 ```
 
 如需投稿，再让 AI 先生成 dry-run 预览；确认成品、标题、简介和分 P 顺序后，明确同意才正式上传。
